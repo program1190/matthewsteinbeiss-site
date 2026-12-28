@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Social — Matthew Raya Steinbeiss",
+  title: "Social — Matthew Steinbeiss",
   description:
-    "Find Matthew Raya Steinbeiss on Spotify, Instagram, Apple Music, and more.",
+    "Find Matthew Steinbeiss on Spotify, Instagram, Apple Music, and more.",
 };
 
 const platforms = [

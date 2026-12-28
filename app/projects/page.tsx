@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { sites } from "@/components/sites";
 
 export const metadata: Metadata = {
-  title: "Projects — Matthew Raya Steinbeiss",
+  title: "Projects — Matthew Steinbeiss",
   description:
-    "The websites and projects Matthew Raya Steinbeiss makes: Botanical Gesture Lab, Watercolor Birds, Maffer Music and the Seeds of Discontent podcast.",
+    "The websites and projects Matthew Steinbeiss makes: Botanical Gesture Lab, Watercolor Birds, Maffer Music and the Seeds of Discontent podcast.",
   alternates: { canonical: "https://matthewsteinbeiss.com/projects" },
 };
 

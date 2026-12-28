@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Making — Matthew Raya Steinbeiss",
+  title: "Making — Matthew Steinbeiss",
   description: "3D printing and woodworking projects.",
 };
 

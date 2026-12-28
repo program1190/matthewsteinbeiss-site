@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy — Matthew Raya Steinbeiss",
+  title: "Privacy — Matthew Steinbeiss",
   description: "How matthewsteinbeiss.com handles your data and advertising cookies.",
   alternates: { canonical: "https://matthewsteinbeiss.com/privacy" },
 };

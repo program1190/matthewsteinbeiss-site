@@ -18,7 +18,7 @@ export default function Nav() {
           href="/"
           className="font-serif text-xl italic text-foreground"
         >
-          Matthew Raya Steinbeiss
+          Matthew Steinbeiss
         </Link>
         <ul className="flex gap-6 text-sm text-muted">
           {links.map(({ href, label }) => (
