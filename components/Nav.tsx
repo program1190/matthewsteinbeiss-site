@@ -4,6 +4,7 @@ const links = [
   { href: "/music", label: "Music" },
   { href: "/art", label: "Art" },
   { href: "/making", label: "Making" },
+  { href: "/projects", label: "Projects" },
   { href: "/social", label: "Social" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import { sites } from "@/components/sites";
 
 export const metadata: Metadata = {
   alternates: {
@@ -88,6 +89,32 @@ export default function Home() {
             <p className="text-sm text-muted">{description}</p>
           </Link>
         ))}
+      </div>
+
+      <div className="mt-20">
+        <h2 className="mb-6 font-serif text-3xl italic text-foreground">
+          Sites I make
+        </h2>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          {sites.map(({ name, url, domain, blurb }) => (
+            <a
+              key={url}
+              href={url}
+              className="group rounded-xl border border-border bg-background p-6 transition-colors hover:border-accent"
+            >
+              <h3 className="mb-1 font-serif text-xl italic text-foreground transition-colors group-hover:text-accent">
+                {name} →
+              </h3>
+              <p className="mb-2 text-xs text-muted">{domain}</p>
+              <p className="text-sm text-muted">{blurb}</p>
+            </a>
+          ))}
+        </div>
+        <p className="mt-6 text-sm">
+          <Link href="/projects" className="text-accent underline-offset-4 hover:underline">
+            More about each project →
+          </Link>
+        </p>
       </div>
     </div>
   );
